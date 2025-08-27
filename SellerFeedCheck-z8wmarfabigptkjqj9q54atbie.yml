@@ -1,0 +1,11 @@
+<yml_catalog>
+    <shop>
+        <offers>
+            <offer id="dress01whiteS">
+                <price>1100</price>
+                <oldprice>1200</oldprice>
+                <min_price>900</min_price>
+            </offer>
+        </offers>
+    </shop>
+</yml_catalog>
